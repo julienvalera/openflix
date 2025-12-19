@@ -1,0 +1,35 @@
+# Openflix - GitHub Security Protection
+
+# CRITICAL: Secrets and Configuration
+.env
+*.env.local
+*.env.production
+
+# CRITICAL: Container Data
+config/
+data/
+
+# Runtime
+*.log
+logs/
+
+# SSL/TLS Certificates
+*.pem
+*.key
+*.crt
+ssl/
+certs/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Temporary files
+tmp/
+.cache/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
